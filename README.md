@@ -12,5 +12,14 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0013-roman-to-integer/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/1768-merge-strings-alternately/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0013-roman-to-integer/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0013-roman-to-integer/) | Easy |
 <!---LeetCode Topics End-->
