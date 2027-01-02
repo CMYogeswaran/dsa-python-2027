@@ -8,11 +8,13 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0392-is-subsequence](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0392-is-subsequence/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/1768-merge-strings-alternately/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0013-roman-to-integer/) | Easy |
+| [0392-is-subsequence](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0392-is-subsequence/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -22,4 +24,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0013-roman-to-integer/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
