@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/2239-find-closest-number-to-zero/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -27,5 +28,6 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/CMYogeswaran/dsa-python-2027/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
